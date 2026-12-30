@@ -1,16 +1,36 @@
-## Hi there 👋
+Hi, I'm Augustine Mjomba 👋
+Geospatial Analyst | GIS Developer | Remote Sensing Enthusiast
+I'm a Geospatial Information Science graduate interested in using geospatial technologies, programming and data science to solve real-world problems.
+My work focuses on transforming spatial data into meaningful insights, developing geospatial applications and automating GIS workflows.
+🚀 Areas of Interest
 
-<!--
-**Augustine019/Augustine019** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GIS & Spatial Analysis: Spatial modelling, cartography, suitability analysis and geospatial data management.
+Remote Sensing: Satellite image processing, land-cover analysis, vegetation monitoring and Earth observation.
+GIS Development: WebGIS, spatial databases, interactive mapping and geospatial application development.
+Programming & Automation: Python, JavaScript and automation of geospatial workflows.
+Geospatial AI: Exploring machine learning and deep learning applications in geospatial science.
 
-Here are some ideas to get you started:
+🛠️ Technologies & Tools
+GIS & Remote Sensing
+QGIS | ArcGIS | GDAL | Rasterio | GeoPandas
+Programming
+Python | JavaScript | SQL | HTML | CSS
+WebGIS & Databases
+OpenLayers | GeoServer | PostgreSQL | PostGIS
+Development Tools
+Git | GitHub | VS Code | Jupyter Notebook
+📌 Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building reusable Python tools for geospatial analysis.
+Developing interactive WebGIS applications.
+Exploring satellite imagery processing and remote sensing workflows.
+Integrating programming and automation into GIS projects.
+Exploring AI and machine learning for geospatial applications.
+
+🤝 Let's Connect
+
+LinkedIn: Augustine Mjomba
+GitHub: Augustine019
+Email: mjombasolutions450@gmail.com
+
+Interested in geospatial technology, open-source collaboration and solving real-world problems through data and technology.
